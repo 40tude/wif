@@ -6,12 +6,12 @@ Search for a word in files with a specific extension.
 Usage: wif.exe [OPTIONS] --word <WORD> --ext <EXT>
 
 Options:
-  -w, --word <WORD>  Word to search for
-  -x, --ext <EXT>    Extension to filter files by (e.g. rs, txt)
-  -a, --all          Show all matching lines (default: only the first one)
-  -i, --ignore-case  Ignore case when searching (default: case-sensitive)
-  -h, --help         Print help
-  -V, --version      Print version
+* -w, --word <WORD>  Word to search for
+* -x, --ext <EXT>    Extension to filter files by (e.g. rs, txt)
+* -a, --all          Show all matching lines (default: only the first one)
+* -i, --ignore-case  Ignore case when searching (default: case-sensitive)
+* -h, --help         Print help
+* -V, --version      Print version
 
 
 
